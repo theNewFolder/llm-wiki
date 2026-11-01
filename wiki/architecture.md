@@ -19,3 +19,4 @@ Scaling lever: qmd — local hybrid BM25/vector search with LLM reranking, singl
 See [[comparisons]] for when this beats RAG, and [[limitations]] for where it breaks.
 
 Source page: [[llm-wiki-deep-research-report]].
+For an application to agent handoffs, see [[cross-agent-knowledge-sync]].

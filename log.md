@@ -7,3 +7,4 @@
 2026-10-17T04:30Z | INGEST | 17 new wiki pages (8 concept, 3 entity, 1 comparison, 1 timeline, 9 source) + index rebuilt with Workstation / Agents / People / Sources sections; frontmatter `sources:` added to the 5 original pages
 2026-10-17T04:30Z | SUPERSEDE | myosx plan claims (AeroSpace, Gemini CLI, sops-nix primary, user gux) marked superseded by the live state (OmniWM, Antigravity agy, 1Password, user om) in wiki/nix-darwin-migration.md and wiki/myosx-migration-research-2026-09-19.md
 2026-10-17T04:30Z | LINT | scripts/lint_wiki.py (anthropic llm-wiki skill) run after ingest; results recorded in commit message
+2026-10-17T03:27Z | INGEST | selected shared-conversation request and decisions; recorded incomplete sources; added cross-agent-knowledge-sync synthesis with primary client docs, index entry, and architecture backlink. Local work; no publication or completed attachment ingestion implied.

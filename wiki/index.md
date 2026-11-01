@@ -48,6 +48,8 @@ updated: 2026-10-17
 - [[m5-hybrid-contract-2026-10-16]] — hybrid contract + them5 conflict audit
 - [[live-machine-audit-2026-10-17]] — this session's read-only machine inspection
 
+- [[cross-agent-knowledge-sync]] — evidence-aware handoffs, shared guidance, client adapters, and verification states
+
 ## Meta
 - [../CLAUDE.md](../CLAUDE.md) — schema (the program)
 - [../log.md](../log.md) — operation log
