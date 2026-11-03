@@ -1,7 +1,7 @@
 ---
 type: index
 title: Wiki Index
-updated: 2026-10-17
+updated: 2026-11-03
 ---
 
 # Wiki Index
@@ -15,7 +15,7 @@ updated: 2026-10-17
 - [[limitations]] — criticisms, scaling limits, enterprise gaps
 
 ## Workstation — macOS / nix-darwin (ingested 2026-10-17)
-- [[machine-oms-macbook-pro]] — entity: live state of the M5 Max Mac, open defects, operating rules
+- [[machine-oms-macbook-pro]] — entity: live state of the M5 Max Mac. 2026-11-03 store GC: 95 → 5 generations, 121G → 98G
 - [[hybrid-them5-overlay-contract]] — nix-darwin owns the system, them5 is a script overlay; what each may touch
 - [[nix-darwin-migration]] — September plan vs what shipped; bootstrap; darwin traps
 - [[flake-layout-shared-nixos-darwin]] — hosts/modules layout for one flake spanning NixOS and macOS
@@ -24,7 +24,7 @@ updated: 2026-10-17
 - [[secrets-1password-op-run]] — op.env.tpl, with-secrets, per-server op wrappers, opnix
 - [[macos-defaults-for-tiling-wm]] — the system.defaults a tiling WM needs; speed keys; TCC/BTM traps
 - [[tiling-wm-macos]] — timeline yabai → AeroSpace → OmniWM; SIP/SA costs; hotkey layer decision
-- [[local-inference-m5]] — Ollama launchd env, oMLX pinned-model lesson, MLX in venvs, sizing
+- [[local-inference-m5]] — Ollama 0.40.14 env (keep-alive 5m, 64k context), oMLX pinned-model lesson, MLX in venvs
 
 ## Agents — instructions, skills, MCP, memory
 - [[agent-instruction-files]] — AGENTS.md canonical, CLAUDE.md/GEMINI.md import it; who reads what

@@ -41,6 +41,7 @@ Compiled 2026-09-20. Each entry: source consulted during the deep-research pass.
 35. M5 setup hybrid contract + them5 audit (2026-10-16) — raw/2026-10-16-m5-hybrid-contract.md
 36. gunix → myosx digest (2026-10-16) — raw/2026-10-16-gunix-myosx-digest.md
 37. Live machine audit of oms-MacBook-Pro (2026-10-17) — raw/2026-10-17-live-machine-audit.md; docs verified: https://learn.chatgpt.com/docs/build-skills , https://geminicli.com/docs/cli/skills/ , https://geminicli.com/docs/cli/gemini-md/ , https://code.claude.com/docs/en/skills , https://code.claude.com/docs/en/memory , https://github.com/basicmachines-co/basic-memory , https://github.com/nix-darwin/nix-darwin/issues/1576 , https://mgaebler.me/en/blog/nix-macos-tahoe-btm-blocks-launchdaemons/
+38. Store GC measurement on oms-MacBook-Pro (2026-11-03) — raw/2026-11-03-store-gc.md
 ## Consulted 2026-10-17: cross-agent handoff
 
 - Shared conversation, selected visible request and decisions: (shared Claude conversation; link withheld from the public repo) — availability and capture boundaries in [selected notes](2026-10-17-shared-conversation-selected-notes.md).
