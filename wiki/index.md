@@ -1,7 +1,7 @@
 ---
 type: index
 title: Wiki Index
-updated: 2026-11-03
+updated: 2026-11-14
 ---
 
 # Wiki Index
@@ -50,7 +50,12 @@ updated: 2026-11-03
 
 - [[cross-agent-knowledge-sync]] — evidence-aware handoffs, shared guidance, client adapters, and verification states
 
+## GNU Guix, Guile Scheme & Literate Systems Engineering (ingested 2026-11-14)
+- [[guix-platform-install-architecture]] — universal hardware installer (`GUIX_PLATFORM=generic`), `NeedsPartitionSeparatorP`, multi-disk safety gate, and the Three Iron Laws of fail-closed verification
+- [[guix-build-acceleration]] — the 7-layer Guix build and substitute acceleration stack (`channels-pinned.scm`, `bordeaux`/`ci`, `guix publish --advertise`, GIPS IPFS P2P, `--cores=0 --max-jobs`, `tmpfs`, `guix offload`, `--tune=native`)
+- [[guile-scheme-gexp-shepherd-guide]] — Guile Scheme systems idioms, G-expression staging (`#~`/`#$`/`#$@`), Guile initrd → Shepherd PID 1 boot pipeline, and Emacs/Org-Babel literate OS tangling
+
 ## Meta
 - [../CLAUDE.md](../CLAUDE.md) — schema (the program)
 - [../log.md](../log.md) — operation log
-- [../raw/sources.md](../raw/sources.md) — immutable source list (web sources 1–28, local documents 29–37)
+- [../raw/sources.md](../raw/sources.md) — immutable source list (web sources 1–28, local documents 29–39)

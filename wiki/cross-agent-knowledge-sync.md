@@ -1,14 +1,8 @@
 ---
 type: concept
 title: Cross-agent knowledge and workflow synchronization
-tags:
-- agent-memory
-- skills
-- mcp
-- workflows
-- provenance
-sources:
-- raw/2026-10-17-shared-conversation-selected-notes.md
+tags: [agent-memory, skills, mcp, workflows, provenance]
+sources: [raw/2026-10-17-shared-conversation-selected-notes.md, raw/sources.md]
 confidence: medium
 updated: 2026-10-17
 ---
