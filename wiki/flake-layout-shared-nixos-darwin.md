@@ -5,7 +5,7 @@ tags: [nix, flakes, nix-darwin, home-manager, layout]
 confidence: high
 sources: [raw/2026-09-19-myosx-nix-darwin-migration.md, raw/2026-10-17-github-profile-analysis-thenewfolder.md]
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-11-22
 ---
 
 # Flake layout: NixOS + nix-darwin in one repo
@@ -26,3 +26,5 @@ secrets/.sops.yaml
 - Add `checks`, `formatter` (nixfmt), `devShells`, CI running `nix flake check` — recommended by [[thenewfolder-profile]]'s gap analysis; the live repo has `formatter` only.
 
 Status: the live Mac repo ([[machine-oms-macbook-pro]]) is darwin-only; the shared layout is the target if the NixOS laptop is folded in. See [[nix-darwin-migration]].
+
+For feature-first module organization and the update workflow, see [[dendritic-flake-maintenance]].
