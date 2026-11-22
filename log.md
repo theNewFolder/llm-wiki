@@ -12,3 +12,5 @@
 2026-11-14T06:06Z | INGEST | source 39 (raw/2026-11-14-guix-platform-install-digest.md, github.com/theNewFolder/guix-platform-install): added [[guix-platform-install-architecture]], [[guix-build-acceleration]], and [[guile-scheme-gexp-shepherd-guide]]; updated wiki/index.md and raw/sources.md.
 
 2026-11-22T17:20Z | INGEST | Added [[dendritic-flake-maintenance]] and linked it from the layout concept and wiki index.
+
+2026-11-22T18:07Z | INGEST | Added [[declarative-macos-desktop-integration]] and [[private-vps-for-declarative-workstations]].

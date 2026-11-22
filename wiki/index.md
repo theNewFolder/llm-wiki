@@ -20,6 +20,8 @@ updated: 2026-11-22
 - [[nix-darwin-migration]] — September plan vs what shipped; bootstrap; darwin traps
 - [[flake-layout-shared-nixos-darwin]] — hosts/modules layout for one flake spanning NixOS and macOS
 - [[dendritic-flake-maintenance]] — feature ownership, lock refresh, closure review, and activation checks
+- [[declarative-macos-desktop-integration]] — window switching, desktop ownership, and shell startup measurements
+- [[private-vps-for-declarative-workstations]] — signed caches, Linux CI, and a private AI gateway
 - [[nix-systems-externally-extensible]] — zimbatm's nix-systems input; measured 4× eval speedup
 - [[sops-nix-on-darwin]] — sops-nix darwin module, ssh-to-age key derivation, re-key loop
 - [[secrets-1password-op-run]] — op.env.tpl, with-secrets, per-server op wrappers, opnix

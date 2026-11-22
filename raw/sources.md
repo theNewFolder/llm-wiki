@@ -53,3 +53,5 @@ Compiled 2026-09-20. Each entry: source consulted during the deep-research pass.
 39. `guix-platform-install` Universal Hardware Architecture, 7-Layer Build Speed & Guile/Org Masterclass (2026-11-14) — [raw/2026-11-14-guix-platform-install-digest.md](2026-11-14-guix-platform-install-digest.md); https://github.com/theNewFolder/guix-platform-install ; https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html ; https://guix.gnu.org/manual/en/html_node/Shepherd-Services.html ; https://guix.gnu.org/manual/en/html_node/Invoking-guix_002ddaemon.html ; https://guix.gnu.org/en/blog/2023/package-tuning-for-specific-micro-architectures/
 
 40. Dendritic flake maintenance (2026-11-22) — [primary documentation and notes](2026-11-22-dendritic-flake-maintenance.md).
+
+41. Declarative desktop and private VPS integration (2026-11-22) — [primary documentation and measurements](2026-11-22-declarative-desktop-and-vps.md).
