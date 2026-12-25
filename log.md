@@ -14,3 +14,5 @@
 2026-11-22T17:20Z | INGEST | Added [[dendritic-flake-maintenance]] and linked it from the layout concept and wiki index.
 
 2026-11-22T18:07Z | INGEST | Added [[declarative-macos-desktop-integration]] and [[private-vps-for-declarative-workstations]].
+
+2026-12-25T17:59Z | LINT | Manual structural lint (documented scripts/lint_wiki.py absent): checked 38 content pages and 38 index links; added missing tags to five legacy pages; no unresolved wikilinks or unindexed pages.

@@ -1,6 +1,7 @@
 ---
 type: concept
 title: Core Architecture
+tags: [llm-wiki, architecture, raw, index, qmd]
 confidence: high
 sources: [raw/sources.md, raw/llm-wiki-deep-research-report-2026-09-20.md]
 updated: 2026-09-20
